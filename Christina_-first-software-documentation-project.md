@@ -8,6 +8,7 @@ GitHub is the platform where you can store your projects with the version contro
 3. Click on Create account button.
 
 ## Create repository
+
 ## Create wikipage
 ## Create table
 ## Create images
