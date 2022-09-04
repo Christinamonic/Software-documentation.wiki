@@ -1,5 +1,9 @@
 # Software Documentation in GitHub
 
-## To create account in GitHub
-## To create repository
-## To create wikipage
+## Create account in GitHub
+## Create repository
+## Create wikipage
+## Create table
+## Create images
+## Create links
+## Create TOC
