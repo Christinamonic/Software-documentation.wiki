@@ -14,6 +14,8 @@ GitHub is the platform where you can store your projects with the version contro
 4. Choose Public or private to make your repository visible to public or private.
 5. Click on Create repository button.
 
+![Create Repository button ](https://github.com/Christinamonic/Software-documentation/blob/main/recent%20repositories%20image.jpg)
+
 ## Create wikipage
 Once the repository is created the below tab appears
 
@@ -22,6 +24,17 @@ Once the repository is created the below tab appears
 | <>code | Issues | Pull request | Actions | Projects | Wiki | Security | Insights | Settings |
 
 ## Create table
+
 ## Create images
+1. In the <> code tab, click on upload file.
+2. Select the file from the local drive and click ok.
+   The file is uploaded
+3. Right click on the image and copy the link of the image.
+4. Go to the relevant wiki page.
+5. Place the cursor where you want to insert the image.
+6. Click on the **insert image** button from the tools.
+7. Paste the link the **Image url** and type your **alt text**.
+   In the **alt text** box you can describe about the image which wanted to be viewed.
+
 ## Create links
 ## Create TOC
