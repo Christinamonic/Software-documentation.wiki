@@ -1,6 +1,15 @@
 # Software Documentation in GitHub
 GitHub is the platform where you can store your projects with the version controlling option. It is wide spread and has been used my millions of the people.
 
+# Table of contents
+1. [Create account in GitHub.](#create-account-in-github.)
+2. [Create repository](#create-repository)
+3. [Create Wikipage](#create-wikipage)
+4. [Create table](#Create-table)
+5. [Create image](#Create-image)
+6. [Create mail link](#Create-mail-link)
+7. [Create TOC](#Create-TOC)
+
 ## Create account in GitHub.
 1. Go to **https://github.com**.
 2. Click on the sighn-up for GitHub.
@@ -25,7 +34,7 @@ Once the repository is created the below tab appears
 
 ## Create table
 
-## Create images
+## Create image
 1. In the <> code tab, click on upload file.
 2. Select the file from the local drive and click ok.
    The file is uploaded
@@ -36,7 +45,7 @@ Once the repository is created the below tab appears
 7. Paste the link the **Image url** and type your **alt text**.
    In the **alt text** box you can describe about the image which wanted to be viewed.
 
-## Create links
+## Create mail link
 In this section we will learn a simple trick how to insert a mail link which directs you to the mail directory.
 1. Place the cursor where you want to add the link to the wiki page.
 2. Click on the link button from the tool box.
