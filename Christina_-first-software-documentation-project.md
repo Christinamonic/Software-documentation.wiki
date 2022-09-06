@@ -37,4 +37,12 @@ Once the repository is created the below tab appears
    In the **alt text** box you can describe about the image which wanted to be viewed.
 
 ## Create links
+In this section we will learn a simple trick how to insert a mail link which directs you to the mail directory.
+1. Place the cursor where you want to add the link to the wiki page.
+2. Click on the link button from the tool box.
+3. Enter the email id on the **Link text box**
+4. Type mailto: and enter the email id mentioned in the link text box.
+   The link is displayed as below
+   [christinamonic@gmail.com](mailto:christinamonic@gmail.com)
+
 ## Create TOC
